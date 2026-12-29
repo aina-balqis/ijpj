@@ -1,0 +1,581 @@
+{
+  "profile": [
+    {
+      "title": "Maklumat kes",
+      "fields": [
+        {
+          "key": "reference",
+          "label": "No. rujukan kes",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "name",
+          "label": "Nama penuh pegawai",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "paperNo",
+          "label": "Bilangan kertas LTT",
+          "type": "text",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "placement",
+          "label": "Negeri / bahagian / penempatan",
+          "type": "text",
+          "options": [],
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Butiran perkhidmatan",
+      "fields": [
+        {
+          "key": "identity",
+          "label": "No. kad pengenalan",
+          "type": "text",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "birth",
+          "label": "Tarikh lahir",
+          "type": "date",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "firstAppointed",
+          "label": "Tarikh lantikan pertama",
+          "type": "date",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "currentAppointed",
+          "label": "Tarikh lantikan jawatan semasa",
+          "type": "date",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "position",
+          "label": "Jawatan semasa",
+          "type": "text",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "grade",
+          "label": "Gred semasa",
+          "type": "text",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "priorPosition",
+          "label": "Jawatan dan gred semasa pelanggaran",
+          "type": "text",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "employment",
+          "label": "Taraf jawatan",
+          "type": "text",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "salary",
+          "label": "Gaji dan tangga gaji",
+          "type": "text",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "increment",
+          "label": "Tarikh pergerakan gaji",
+          "type": "date",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "homeAddress",
+          "label": "Alamat pegawai",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "officeAddress",
+          "label": "Alamat Ketua Jabatan",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "title": "Laporan dan fakta kes",
+      "fields": [
+        {
+          "key": "reportRef",
+          "label": "Rujukan laporan / memo",
+          "type": "text",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "reportDate",
+          "label": "Tarikh laporan",
+          "type": "date",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "facts",
+          "label": "Latar belakang dan kronologi",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "rules",
+          "label": "Peruntukan dirujuk",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "proof",
+          "label": "Ringkasan bukti",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Rekod ketidakhadiran",
+      "fields": [
+        {
+          "key": "absence",
+          "label": "Tarikh dan bilangan hari mengikut bulan",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "absenceTotal",
+          "label": "Jumlah hari disahkan",
+          "type": "number",
+          "options": [],
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Indeks lampiran",
+      "fields": [
+        {
+          "key": "attachments",
+          "label": "Kod, dokumen dan rujukan bukti mengikut kertas",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        }
+      ]
+    }
+  ],
+  "p35": [
+    {
+      "title": "Kertas penentuan",
+      "fields": [
+        {
+          "key": "department",
+          "label": "Ulasan Ketua Jabatan (jika ada)",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "secretariat",
+          "label": "Ulasan urus setia",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "proposal",
+          "label": "Perakuan",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Lampiran C · Borang penentuan P35",
+      "fields": [
+        {
+          "key": "route",
+          "label": "Laluan yang diputuskan oleh pengerusi",
+          "type": "select",
+          "options": [
+            "P36",
+            "P37"
+          ],
+          "required": true
+        },
+        {
+          "key": "chair",
+          "label": "Nama pengerusi",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "date",
+          "label": "Tarikh keputusan",
+          "type": "date",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "reason",
+          "label": "Alasan / catatan keputusan",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ]
+    }
+  ],
+  "review": [
+    {
+      "title": "Kertas pertimbangan",
+      "fields": [
+        {
+          "key": "department",
+          "label": "Ulasan Ketua Jabatan (jika ada)",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "secretariat",
+          "label": "Ulasan urus setia",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "proposal",
+          "label": "Perakuan",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "draftCharge",
+          "label": "Draf pertuduhan untuk semakan",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Keputusan pengerusi",
+      "fields": [
+        {
+          "key": "finding",
+          "label": "Penemuan",
+          "type": "select",
+          "options": [
+            "Wujud",
+            "Tidak wujud"
+          ],
+          "required": true
+        },
+        {
+          "key": "chair",
+          "label": "Nama pengerusi",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "date",
+          "label": "Tarikh keputusan",
+          "type": "date",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "reason",
+          "label": "Alasan penemuan dan rujukan bukti",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ]
+    }
+  ],
+  "charge": [
+    {
+      "title": "Surat pertuduhan dan akuan penerimaan",
+      "fields": [
+        {
+          "key": "reference",
+          "label": "Rujukan surat pertuduhan",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "issued",
+          "label": "Tarikh surat pertuduhan",
+          "type": "date",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "text",
+          "label": "Teks pertuduhan",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "received",
+          "label": "Tarikh surat diterima",
+          "type": "date",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "ackRef",
+          "label": "Rujukan bukti penyampaian / akuan terima",
+          "type": "text",
+          "options": [],
+          "required": true
+        }
+      ]
+    }
+  ],
+  "response": [
+    {
+      "title": "Representasi pegawai",
+      "fields": [
+        {
+          "key": "due",
+          "label": "Tarikh akhir representasi yang disahkan",
+          "type": "date",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "response",
+          "label": "Status representasi",
+          "type": "select",
+          "options": [
+            "Menunggu",
+            "Diterima",
+            "Tiada selepas tempoh disahkan"
+          ],
+          "required": true
+        },
+        {
+          "key": "responseDate",
+          "label": "Tarikh representasi",
+          "type": "date",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "responseText",
+          "label": "Ringkasan representasi",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "responseRef",
+          "label": "Rujukan representasi",
+          "type": "text",
+          "options": [],
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Ulasan susulan",
+      "fields": [
+        {
+          "key": "division",
+          "label": "Ulasan Ketua Bahagian (jika ada)",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "department",
+          "label": "Ulasan Ketua Jabatan (jika ada)",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        }
+      ]
+    }
+  ],
+  "hearing": [
+    {
+      "title": "Kertas pertimbangan LTT",
+      "fields": [
+        {
+          "key": "secretariat",
+          "label": "Ulasan urus setia selepas representasi",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "proposal",
+          "label": "Perakuan",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Keputusan LTT",
+      "fields": [
+        {
+          "key": "meeting",
+          "label": "Bilangan mesyuarat LTT",
+          "type": "text",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "chair",
+          "label": "Nama pengerusi",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "date",
+          "label": "Tarikh keputusan",
+          "type": "date",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "verdict",
+          "label": "Keputusan yang direkodkan",
+          "type": "select",
+          "options": [
+            "Bersalah",
+            "Tidak bersalah",
+            "Keputusan lain"
+          ],
+          "required": true
+        },
+        {
+          "key": "outcome",
+          "label": "Teks keputusan dan alasan",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "sanction",
+          "label": "Hukuman dan butiran, jika berkenaan",
+          "type": "textarea",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "effective",
+          "label": "Tarikh kuat kuasa, jika berkenaan",
+          "type": "date",
+          "options": [],
+          "required": false
+        }
+      ]
+    }
+  ],
+  "notice": [
+    {
+      "title": "Surat keputusan dan akuan penerimaan",
+      "fields": [
+        {
+          "key": "reference",
+          "label": "Rujukan surat keputusan",
+          "type": "text",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "issued",
+          "label": "Tarikh surat keputusan",
+          "type": "date",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "received",
+          "label": "Tarikh penerimaan keputusan",
+          "type": "date",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "ackRef",
+          "label": "Rujukan akuan terima keputusan",
+          "type": "text",
+          "options": [],
+          "required": false
+        }
+      ]
+    },
+    {
+      "title": "Susulan rayuan",
+      "fields": [
+        {
+          "key": "appealDue",
+          "label": "Tarikh akhir rayuan yang disahkan",
+          "type": "date",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "appealStatus",
+          "label": "Status / rujukan rayuan",
+          "type": "text",
+          "options": [],
+          "required": false
+        },
+        {
+          "key": "appealDate",
+          "label": "Tarikh rayuan, jika ada",
+          "type": "date",
+          "options": [],
+          "required": false
+        }
+      ]
+    }
+  ]
+}
